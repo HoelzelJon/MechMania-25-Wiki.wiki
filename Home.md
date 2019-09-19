@@ -15,8 +15,21 @@ Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wi
 # Getting Started
 Once you understand the rules (at least a little bit), take a look at our starter packs to help you make your bot:
 
+## Requirements
+docker
+
+## Starter Packs
+
 [C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
 [Python Starter Pack](https://github.com/HoelzelJon/mm25-Python-Starter-Pack)
 
 [Java Starter Pack](https://github.com/HoelzelJon/mm25-Java-Starter-Pack)
+
+## Making Changes
+
+
+## Find a Bug?
+
+
+# Submitting Code
