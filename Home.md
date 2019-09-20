@@ -56,6 +56,8 @@ Run `mm play [directory]`.
 * You can get the log file from the game with `--logfile [filename]`
   * then view the game using `--input [filename]`
 
+You can also do `mm play human [directory]` to play manually against your bot!
+
 ## Pushing to the competition
 Make sure your code doesn't crash before pushing! Your bot will lose a match if it crashes.
 * `mm push [directory]` will push your code to the competition
