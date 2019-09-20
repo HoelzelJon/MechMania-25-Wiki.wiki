@@ -39,11 +39,11 @@ Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wi
 ## Starter Packs
 Once you understand the rules (at least a little bit) and have set up your system, take a look at our starter packs to help you make your bot:
 
-[C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
-
 [Python Starter Pack](https://github.com/HoelzelJon/mm25-Python-Starter-Pack)
 
 [Java Starter Pack](https://github.com/HoelzelJon/mm25-Java-Starter-Pack)
+
+[C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
 ## Making Changes
 
