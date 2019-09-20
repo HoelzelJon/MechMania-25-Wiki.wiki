@@ -16,7 +16,6 @@ Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wi
 
 ## Requirements
 * Pre-Setup -- install Java, Node and the `mm` command line tools
-* Setup -- Clone this repository and start running your bot!
 
 ### Pre-Setup
 
