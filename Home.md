@@ -1,5 +1,5 @@
 # Welcome to the MechMania 25 Wiki!
-This wiki should answer any of your questions about the mechanics of the game. If anything is unclear or skipped over, feel free to ask us about it either in person (in 1404 Siebel) or through our [Piazza](https://piazza.com/illinois/fall2019/mm25). The access code for Piazza is mechmania2019.
+This wiki should answer any of your questions about the mechanics of the game. If anything is unclear or skipped over, feel free to ask us about it either in person (in 1404 Siebel), through our [Piazza](https://piazza.com/illinois/fall2019/mm25), or through [Discord](https://discord.gg/XcdkEyQ). The access code for Piazza is mechmania2019.
 
 # Game Basics
 This game is played on a 12x12 board with Player 1 starting in the top left and Player 2 starting in the bottom right.  
@@ -43,7 +43,7 @@ Once you understand the rules (at least a little bit) and have set up your syste
 [C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
 ## Find a Bug?
-Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25) or the discord!
+Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25) or the [Discord](https://discord.gg/XcdkEyQ)!
 
 # Submitting Code
 ## Playing Locally
