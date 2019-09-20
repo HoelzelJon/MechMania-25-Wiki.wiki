@@ -5,7 +5,13 @@ The following are the parameters for a mech setup. These will stay constant thro
 
 ![](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/Mech%20Customization%20WIP.png)
 
-Each mech has a 7-by-7 attack grid. Any of the cells in the diamond shape above can be set to a damage amount to customize a mech's attack. For more information about what attacks do, see (TODO: link to attacks page)
+Each mech has a 7-by-7 attack grid. Any of the cells in the diamond shape above can be set to a damage amount to customize a mech's attack. You can find more information on the rules for attacking on the [Turn and Round Execution](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Turn-and-Round-Execution) page. 
+
+When the mech is attacking, it will also be asked to provide a direction to attack (UP, DOWN, LEFT, or RIGHT). Depending on the direction, the attack pattern will be rotated. 
+- If the attack direction is UP, the attack pattern you specify will not be rotated. 
+- If the attack direction is RIGHT, the attack pattern will be rotated 90 degrees clockwise.
+- If the attack direction is DOWN, the attack pattern will be rotated 180 degrees.
+- If the attack direction is LEFT, the attack pattern will be rotated 90 degrees counter clockwise. 
 
 2. Terrain creation
 
