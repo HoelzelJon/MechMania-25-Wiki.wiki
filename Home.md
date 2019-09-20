@@ -47,8 +47,8 @@ Once you understand the rules (at least a little bit) and have set up your syste
 
 [C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
-## Find a Bug?
-Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25) or the [Discord](https://discord.gg/XcdkEyQ)!
+## Find a Bug of Have a Question?
+Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25)! The access code is `mechmania2019`.
 
 # Submitting Code
 ## Playing Locally
