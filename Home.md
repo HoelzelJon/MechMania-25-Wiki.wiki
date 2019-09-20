@@ -19,7 +19,7 @@ Read more about turn and round execution [here](https://github.com/HoelzelJon/Me
 1. First, install Java. To do this, see [this guide](https://docs.oracle.com/en/java/javase/13/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A) for help.
     * Advice for Windows users:
         * Make sure to set the `JAVA_HOME` variable as a SYSTEM environment variable, rather than a user environment variable.
-        * Make sure to NOT have `bin` at the end of your `JAVA_HOME` environment variable.
+        * Make sure to NOT have `\bin` at the end of your `JAVA_HOME` environment variable.
     * Check that the `JAVA_HOME` environment variable is set correctly.
         * For Windows, you can run `echo %JAVA_HOME%`. You should see a result similar to `C:\Program Files\Java\jdk1.8.0_171`. Note that this does NOT end with `\bin`.
         * For Mac and Linux users, you can run `echo $JAVA_HOME`. You should see a result similar to `/Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home`.
