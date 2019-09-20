@@ -3,9 +3,11 @@ The following is a description of how the game engine executes a turn.
 
 1. First, some terminology. As stated in the Game Basics section of the main wiki, each time your bots send data to the game engine, a _turn_ is taken. Every turn there are 3 _rounds_. In each round, one mech from each competitor first moves in the _move phase_ and then attacks during the _attack phase_. The move phase operates in _steps_, moving each mech one position at a time.
 
-2. The priorities which your bot specifies in its decision each turn are used to decide which of your mechs activate in which of the 3 rounds. Priorities must be unique -- one player cannot have two mechs participating in the same round.
+2. The priorities which your bot specifies in its decision each turn are used to decide which of your mechs activate in which of the 3 rounds. Priorities should be between 1 and 3, with 1 being the first round of the turn. Priorities must be unique -- one player cannot have two mechs participating in the same round. If any of a player's bots have been destroyed, there will still be 3 rounds, but not all of them will have one of that player's mechs doing things.
 
-3. The board will begin to shrink as the game goes on to encourage mechs to fight. On turns 15, 20, 24, 27, 29, and 30 extremely high health terrain is created on the border of the board, causing collisions (see below) with any mechs on that border.
+3. A mech has a list of steps in the movement phase of the round. The length of this list of steps must equal the mech's speed. Each element of this list can be any of (UP, DOWN, LEFT, RIGHT, STAY), where STAY indicates that the mech should not move for that step.
+
+4. The board will begin to shrink as the game goes on to encourage mechs to fight. On turns 15, 20, 24, 27, 29, and 30 extremely high health terrain is created on the border of the board, causing collisions (see below) with any mechs on that border.
 
 # Round Execution
 During each movement step and in the attack phase the mechs act simultaneously. This can cause some interesting interactions for collisions and attacking which are described below:
