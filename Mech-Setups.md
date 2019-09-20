@@ -6,7 +6,7 @@ When setting up a mech, you can choose its health, speed, and attack layout.
 This is how mechs will be set up.
 1. Attack pattern
 
-
+![](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/Mech%20Customization%20WIP.png)
 
 2. Terrain creation
 
