@@ -36,4 +36,4 @@ You have a total of 24 points per bot to allocate.  Costs for things are in the 
 | 9 | 20 | 20 | -- |
 | 10 | -- | -- | -- |
 
-The cost of a bot's attack setup is the sum of the attack costs for each tile (so, an attack pattern with five attack tiles each set to 1 attack would cost 5*1=5 points). The cost of an attack tile is increased by 2 if it is set as a terrain-creation tile.
+The cost of a mech's attack setup is the sum of the attack costs for each tile (so, an attack pattern with five attack tiles each set to 1 attack would cost 5*1=5 points). The cost of an attack tile is increased by 2 if it is set as a terrain-creation tile.
