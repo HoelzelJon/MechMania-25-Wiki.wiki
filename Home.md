@@ -49,9 +49,10 @@ Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25) or the d
 # Submitting Code
 ## Playing Locally
 Run `mm play [directory]`.
-    * You can get the log file from the game with `--logfile [filename]`
-        * then view the game using `--input [filename]`
+* You can get the log file from the game with `--logfile [filename]`
+  * then view the game using `--input [filename]`
 
 ## Pushing to the competition
-`mm push [directory]` will push your code to the competition
-`mm watch` will let you spectate games you have played with other competitors
+Make sure your code doesn't crash before pushing! Your bot will lose a match if it crashes.
+* `mm push [directory]` will push your code to the competition
+* `mm watch` will let you spectate games you have played with other competitors
