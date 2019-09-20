@@ -4,6 +4,10 @@ This wiki should answer any of your questions about the mechanics of the game. I
 # Game Basics
 This game is played on a 12x12 board with Player 1 starting in the top left and Player 2 starting in the bottom right.  
 
+```diff
+- NOTE: all grid-based indexing is done as (x,y), with (0,0) representing the bottom-left corner. So, the point (11,0) is the bottom-right corner tile of the map.
+```
+
 Each player will control 3 mechs (or units) which will battle to the death! Each turn of the game there are 3 rounds which are themselves made up of a movement phase and an attack phase. Your code will specify in what order your mechs will take their actions. Each round two mechs (one from each player) will be first moving and then attacking simultaneously. You will have to plan ahead where you want to go and also where you think your enemy will go!
 
 Read about the lore [here](https://acheng33.github.io/story.html?).
