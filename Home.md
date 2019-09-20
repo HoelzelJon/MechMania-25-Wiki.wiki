@@ -10,7 +10,7 @@ Read about the lore [here](https://acheng33.github.io/story.html?)
 
 Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
 
-Read more about how a round is executed, including collision resolution and attack specification [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Turn-and-Round-Execution).
+Read more about turn and round execution [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Turn-and-Round-Execution).
 
 # Getting Started
 
