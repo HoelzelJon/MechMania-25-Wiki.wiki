@@ -8,9 +8,9 @@ Each player will control 3 mechs (or units) which will battle to the death! Each
 
 Read about the lore [here](https://acheng33.github.io/story.html?)
 
-Read more about how a round is executed, including collision resolution and attack specification [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Round-Execution).
-
 Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
+
+Read more about how a round is executed, including collision resolution and attack specification [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Round-Execution).
 
 # Getting Started
 
