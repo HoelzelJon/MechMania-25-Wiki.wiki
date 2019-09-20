@@ -13,14 +13,21 @@ Read more about a round is executed, including collision resolution and attack s
 Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
 
 # Getting Started
-Once you understand the rules (at least a little bit), take a look at our starter packs to help you make your bot:
 
 ## Requirements
-(copy stuff from [README](https://github.com/HoelzelJon/MM25-Java-Starter-Pack))
-docker (installation steps here)
-node (installation steps here)
+* Pre-Setup -- install Node and the `mm` command line tools
+* Setup -- Clone this repository and start running your bot!
+
+### Pre-Setup
+
+1. First, install Node. To do this, go [here](https://nodejs.org/en/download/) and download the Windows Installer.
+
+2. Run `npm install -g mechmania`.  This gets the `mm` command line tools, which are used to test and submit bots for the tournament.
+
+3. Check out our starter packs below. They will have more information on how to use the tools. Otherwise use `mm help` for more information!
 
 ## Starter Packs
+Once you understand the rules (at least a little bit) and have set up your system, take a look at our starter packs to help you make your bot:
 
 [C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
