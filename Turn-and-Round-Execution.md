@@ -7,13 +7,13 @@ The following is a description of how the game engine executes a turn.
 
 3. A mech has a list of steps in the movement phase of the round. The length of this list of steps must equal the mech's speed. Each element of this list can be any of (UP, DOWN, LEFT, RIGHT, STAY), where STAY indicates that the mech should not move for that step.
 
-4. The board will begin to shrink as the game goes on to encourage mechs to fight. On turns 15, 20, 24, 27, 29, and 30 extremely high health terrain is created on the border of the board, causing collisions (see below) with any mechs on that border.
+4. The board will begin to shrink as the game goes on to encourage mechs to fight. On turns 15, 20, 24, 27, 29, and 30 extremely high health terrain is created on the border of the board, causing collisions which instantly kill any mechs unfortunate enough to be hiding out there.
 
 # Round Execution
 During each movement step and in the attack phase the mechs act simultaneously. This can cause some interesting interactions for collisions and attacking which are described below:
 
 ## Collisions
-1. In the event of any collision, all involved mechs and terrain take 1 damage.
+1. In the event of any collision (with the exception of the board-shrinking-insta-gib mentioned above), all involved mechs and terrain take 1 damage.
 
 2. During a movement step of the move phase, if two mechs attempt to move onto the same position, they both take collision damage and are repelled, leaving the sought-after position empty. 
 
