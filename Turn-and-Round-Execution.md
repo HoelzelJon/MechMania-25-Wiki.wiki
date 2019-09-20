@@ -30,4 +30,4 @@ During each movement step and in the attack phase the mechs act simultaneously. 
 
 3. If a mech uses a terrain creation attack at a location, terrain is only created there if no mech or terrain is already present at that location.
 
-For more information about attack patterns and attack directions, see the [Mech Setup page](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
+For more information about attack patterns and attack directions, see the [Mech Setups page](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
