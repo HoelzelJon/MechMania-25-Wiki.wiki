@@ -1,21 +1,23 @@
-# Mech Setups
+# Setup Overview
+The following are the parameters for a mech setup. These will stay constant throughout a game (except health, which will go down as the mech takes damage).
 
-When setting up a mech, you can choose its health, speed, and attack layout.
-
-## Overview
-This is how mechs will be set up.
 1. Attack pattern
 
 ![](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/Mech%20Customization%20WIP.png)
+Each mech has a 7-by-7 attack grid. Any of the cells in the shape above can be set to a damage amount to customize a mech's attack. For more information about what attacks do, see (TODO: link to attacks page)
 
 2. Terrain creation
 
-For any tile in the attack pattern with a nonzero attack, you can also add a "terrain creation" toggle on that tile.  If this is set, the bot will build terrain with health equal to that tile's attack, but only when the tile is empty when the attack happens. 
+For any cell in the attack pattern with a nonzero attack, you can also add a "terrain creation" toggle on that cell.  If this is set, the bot will build terrain with health equal to that cell's attack, but only when the tile being attacked is empty (i.e. has no terrain or units on it).
 
 3. Speed
 
+A mech's speed determines how many movement steps it can take in a turn.
 
 4. Health
+
+A mech's health represents the amount of damage it can take before it is destroyed.
+
 
 ## Point System
 You have a total of 24 points per bot to allocate.  Costs for things are in the below table:
@@ -33,4 +35,4 @@ You have a total of 24 points per bot to allocate.  Costs for things are in the 
 | 9 | 20 | 20 | -- |
 | 10 | -- | -- | -- |
 
-The cost of an attack tile is increased by 2 if it is set as a terrain-creation tile.
+The cost of a bot's attack setup is the sum of the attack costs for each tile (so, an attack pattern with five attack tiles each set to 1 attack would cost 5*1=5 points). The cost of an attack tile is increased by 2 if it is set as a terrain-creation tile.
