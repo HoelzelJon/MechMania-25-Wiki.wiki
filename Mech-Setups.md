@@ -4,6 +4,7 @@ The following are the parameters for a mech setup. These will stay constant thro
 1. Attack pattern
 
 ![](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/Mech%20Customization%20WIP.png)
+
 Each mech has a 7-by-7 attack grid. Any of the cells in the shape above can be set to a damage amount to customize a mech's attack. For more information about what attacks do, see (TODO: link to attacks page)
 
 2. Terrain creation
