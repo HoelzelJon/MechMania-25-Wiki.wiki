@@ -15,7 +15,7 @@ Read more about turn and round execution [here](https://github.com/HoelzelJon/Me
 # Getting Started
 
 ## Requirements
-
+### Pre-Setup
 1. First, install Java. To do this, see [this guide](https://docs.oracle.com/en/java/javase/13/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A) for help.
     * Advice for Windows users:
         * Make sure to set the `JAVA_HOME` variable as a SYSTEM environment variable, rather than a user environment variable.
