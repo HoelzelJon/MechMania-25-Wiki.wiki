@@ -4,11 +4,9 @@ This wiki should answer any of your questions about the mechanics of the game. I
 # Game Basics
 This game is played on a 12x12 board with Player 1 starting in the top left and Player 2 starting in the bottom right.  
 
-** TODO: INSERT IMAGE OF BOARD **  
+Each player will control 3 mechs (or units) which will battle to the death! Each turn of the game there are 3 rounds which are themselves made up of a movement phase and an attack phase. Your code will specify in what order your mechs will take their actions. Each round two mechs (one from each player) will be first moving and then attacking simultaneously. You will have to plan ahead where you want to go and also where you think your enemy will go!
 
-Each player will control 3 mechs (or units) which will battle to the death! Each turn of the game there are 3 rounds which are themselves made up of a move phase and an attack phase. Your code will specify in what order your mechs will take their actions. Each round two mechs (one from each player) will be first moving and then attacking simultaneously. You will have to plan ahead where you want to go and also where you think your enemy will go!
-
-Read more about a round is executed, including collision resolution and attack specification [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Round-Execution).
+Read more about how a round is executed, including collision resolution and attack specification [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Round-Execution).
 
 Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wiki/wiki/Mech-Setups).
 
@@ -32,9 +30,9 @@ Read more about mech setups [here](https://github.com/HoelzelJon/MechMania-25-Wi
 
 3. Run `npm install -g mechmania`.  This gets the `mm` command line tools, which are used to run the game, test and submit bots for the tournament.
 
-4. Run `mm download` to download required files.
+4. Run `mm download` to download the required files.
 
-5. Check out our starter packs below! They will have more information on how to use the tools. Otherwise use `mm help` for more information.
+5. Check out our starter packs below! They will have more information on how to use the tools. Otherwise, use `mm help` for more information.
 
 ## Starter Packs
 Once you understand the rules (at least a little bit) and have set up your system, take a look at our starter packs to help you make your bot:
@@ -45,10 +43,15 @@ Once you understand the rules (at least a little bit) and have set up your syste
 
 [C++ Starter Pack](https://github.com/HoelzelJon/mm25-Cpp-Starter-Pack)
 
-## Making Changes
-
-
 ## Find a Bug?
-
+Tell us through the [Piazza](https://piazza.com/illinois/fall2019/mm25) or the discord!
 
 # Submitting Code
+## Playing Locally
+Run `mm play [directory]`.
+    * You can get the log file from the game with `--logfile [filename]`
+        * then view the game using `--input [filename]`
+
+## Pushing to the competition
+`mm push [directory]` will push your code to the competition
+`mm watch` will let you spectate games you have played with other competitors
