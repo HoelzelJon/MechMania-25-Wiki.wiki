@@ -23,6 +23,8 @@ During each movement step and in the attack phase the mechs act simultaneously. 
 
 5. Collisions can ripple as mechs are repelled back to where they were if another mech had attempted to move there. These new collisions are processed according to the rules above until there are no more collisions detected.
 
+6. If a mech is involved in a collision, it stops moving for the rest of the current movement phase. It will still attack during the attack phase if the bot decision commanded it to.
+
 ## Attack Rules
 1. Remember, friendly fire happens in this game!
 
