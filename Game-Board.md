@@ -3,4 +3,4 @@ The game is played on a 12x12 board indexed as (x, y) where (0, 0) is the bottom
 
 In the below representation of that map, "A1", "A2", and "A3" represent the starting positions of Player 1's mechs (with IDs 1, 2, and 3 respectively). "B4", "B5", and "B6" represent the starting positions of Player 2's mechs (with IDs 4, 5, and 6 respectively). Numbers represent terrain objects with that respective health value. Empty cells are blank tiles.
 
-![MM25 Game Board](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/MM25%20Game%20Board.jpg)
+![MM25 Game Board](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/MechMania25%20Game%20Board.jpg)
