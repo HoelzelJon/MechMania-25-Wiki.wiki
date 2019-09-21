@@ -11,7 +11,8 @@ When the mech is attacking, it will also be asked to provide a direction to atta
 - If the attack direction is UP, the attack pattern you specify will not be rotated. 
 - If the attack direction is RIGHT, the attack pattern will be rotated 90 degrees clockwise.
 - If the attack direction is DOWN, the attack pattern will be rotated 180 degrees.
-- If the attack direction is LEFT, the attack pattern will be rotated 90 degrees counter clockwise. 
+- If the attack direction is LEFT, the attack pattern will be rotated 90 degrees counter clockwise.
+- If the attack direction is STAY, no attack will be executed. 
 
 2. Terrain creation
 
