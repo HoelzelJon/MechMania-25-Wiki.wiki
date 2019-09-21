@@ -4,3 +4,5 @@ The game is played on a 12x12 board indexed as (x, y) where (0, 0) is the bottom
 In the below representation of that map, "A1", "A2", and "A3" represent the starting positions of Player 1's mechs (with IDs 1, 2, and 3 respectively). "B4", "B5", and "B6" represent the starting positions of Player 2's mechs (with IDs 4, 5, and 6 respectively). Numbers represent terrain objects with that respective health value. Empty cells are blank tiles.
 
 ![MM25 Game Board](https://media.discordapp.net/attachments/495686480552001538/624839539965558794/unknown.png?width=622&height=592)
+
+You may notice that initially the two players' mechs are isolated from one another by a line of walls. Make sure you factor this into your strategy!
