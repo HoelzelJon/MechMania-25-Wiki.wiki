@@ -1,7 +1,7 @@
 # Setup Overview
 The following are the parameters for a mech setup. These will stay constant throughout a game (except health, which will go down as the mech takes damage).
 
-1. Attack pattern
+## Attack pattern
 
 ![](https://github.com/HoelzelJon/MechMania-25-Wiki/blob/master/Mech%20Customization%20WIP.png)
 
@@ -14,15 +14,15 @@ When the mech is attacking, it will also be asked to provide a direction to atta
 - If the attack direction is LEFT, the attack pattern will be rotated 90 degrees counter clockwise.
 - If the attack direction is STAY, no attack will be executed. 
 
-2. Terrain creation
+## Terrain creation
 
 For any cell in the attack pattern with a nonzero attack, you can also add a "terrain creation" toggle on that cell.  If this is set, the bot will build terrain with health equal to that cell's attack, but only when the tile being attacked is empty (i.e. has no terrain or units on it).
 
-3. Speed
+## Speed
 
 A mech's speed determines how many movement steps it can take in a turn.
 
-4. Health
+## Health
 
 A mech's health represents the amount of damage it can take before it is destroyed.
 
